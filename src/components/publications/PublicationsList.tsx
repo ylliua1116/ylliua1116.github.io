@@ -130,7 +130,17 @@ export default function PublicationsList({ config, publications, embedded=false 
 
             {label:'arXiv',href:meta?.arxiv||''},
 
-            {label:zh?'论文页':'Paper',href:!pub.doi&&!meta?.arxiv?pub.url||'':''},
+            {label:meta?.conferencePage?'OpenReview':(zh?'论文页':'Paper'),href:meta?.conferencePage?pub.url||'':(!pub.doi&&!meta?.arxiv?pub.url||'':'')},
+
+            {label:'NeurIPS',href:meta?.conferencePage||''},
+
+            {label:zh?'项目主页':'Project',href:meta?.project||''},
+
+            {label:zh?'研究海报':'Poster',href:meta?.poster||''},
+
+            {label:zh?'演示文稿':'Slides',href:meta?.slides||''},
+
+            {label:zh?'交互实验':'Live Demo',href:meta?.demo||''},
 
             {label:'PDF',href:meta?.pdf||pub.pdfUrl||''},
 
@@ -139,6 +149,8 @@ export default function PublicationsList({ config, publications, embedded=false 
           ].filter(l=>Boolean(l.href));
 
           return <article key={pub.id} id={`paper-${pub.id}`} className="scroll-mt-24 overflow-hidden rounded-2xl border border-violet-200/80 dark:border-violet-400/25 bg-white dark:bg-[#342847] shadow-[0_9px_34px_-24px_rgba(86,54,137,.48)] transition hover:border-violet-400 dark:hover:border-violet-300/55">
+
+            {meta?.legacyBibkey&&<span id={`paper-${meta.legacyBibkey}`} className="block scroll-mt-24" aria-hidden="true"/>}
 
             <div className="p-4 sm:p-5 flex flex-col sm:flex-row gap-4 sm:gap-5">
 
@@ -172,6 +184,8 @@ export default function PublicationsList({ config, publications, embedded=false 
                     </span>
                   );
                 })}</p>
+
+                {meta?.collaboration&&<p className="text-xs leading-5 text-neutral-500 dark:text-neutral-400">{zh?meta.collaborationZh:meta.collaboration}</p>}
 
                 <p className="text-sm font-medium text-violet-700 dark:text-violet-200">{pub.venue||pub.journal||pub.conference}</p>
 

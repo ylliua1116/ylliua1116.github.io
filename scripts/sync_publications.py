@@ -14,7 +14,7 @@ def render(p, zh=False):
       'keywords':', '.join(p.get('keywordsZh' if zh else 'keywords',p.get('keywords',[]))),
       'preview':p.get('preview',''),
     }
-    for k in ['journal','booktitle','url','doi','pdf','code','arxiv','abstract','citationCount','citationUrl']:
+    for k in ['journal','booktitle','url','doi','pdf','code','arxiv','eprint','archivePrefix','primaryClass','abstract','citationCount','citationUrl']:
         if p.get(k):fields[k]=p[k]
     output=[f"@{p['entry']}{{{p['bibkey']},"]
     for k,v in fields.items():

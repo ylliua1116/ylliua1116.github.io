@@ -1,3 +1,10 @@
+## Research update — 2026-12-01
+
+- Consolidated CAUSAL-UCB resources under the September 2026 acceptance news; kept the RCFA arXiv release as the separate November news item (both languages). Resource availability is current, not dated to September.
+- Added CAUSAL-UCB publication, conference, project, poster, code and demo links.
+- Replaced the old Federated PPO entry with RCFA (arXiv:2611.39935), with a separate collaboration note and updated bilingual content.
+- Added a conceptual RCFA thumbnail and retained the old publication anchor for incoming links.
+
 ## V6.8 (2026-10-13)
 
 - New academic portrait mark and favicon; white blouse instead of gown; `profile.jpg` can be overwritten directly.

@@ -49,7 +49,7 @@
 
 *Research collaborator: [Xiaojuan Zhang](https://research.a-star.edu.sg/researcher/xiao-juan-zhang/) · 2025 – Present · Ongoing research collaboration*
 
-- **Federated Decision-Making for UAV–USV Cooperation:** Investigated cooperative sensing and resource-aware control in maritime UAV–USV networks under coupled communication, energy, and task-queue constraints. Explored Federated PPO and UAV-assisted policy aggregation for decentralized decision-making, balancing sensing quality, information exchange, and operational efficiency. Related work was **submitted to IEEE TVT**.
+- **Resource-Conditioned Federated Policy Aggregation (RCFA):** Studied contribution-ranking reversals under coupled shared bandwidth, battery and sensing backlog constraints. Evaluated candidate policy aggregates with paired, resource-stratified fleet rollouts and analyzed finite-candidate selection uncertainty. Public preprint: [arXiv:2611.39935](https://arxiv.org/abs/2611.39935) (see arXiv for the public version’s author list).
 
 - **Robust Hierarchical Federated Sensing:** Investigated collaborative perception across heterogeneous maritime edge devices under non-IID data, unreliable wireless updates, and potentially anomalous client contributions. Explored hierarchical federated fusion with update-quality screening, robust aggregation, and soft synchronization to improve the reliability of distributed model coordination. Related work is **under review at IEEE IoTJ**.
 

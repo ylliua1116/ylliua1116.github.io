@@ -23,6 +23,7 @@
 - **AIoTC 2025 (Published; Best Paper Award)** — Low-Altitude Task Offloading for UAV–USV Collaboration in Marine Edge-Enabled Networks.
 - **IEEE TIM 2025 (Published)** — PSO-Based Optimal Coverage Path Planning for Surface Defect Inspection of 3C Components With a Robotic Line Scanner.
 - **arXiv:2608.08110 (Public Preprint)** — Dependency-Aware HARQ and Link Adaptation for Wireless Transmission of Open-Vocabulary Scene Graphs.
+- **arXiv:2611.39935 (Public Preprint)** — Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT.
 
 Non-archival manuscripts with pending decisions are listed separately in Publications.
 

@@ -30,7 +30,8 @@ export default function SelectedPublications({
   // Prioritize the NeurIPS paper on the homepage.
   // Preserve the original relative order of all other papers.
   const getPriority = (pub: Publication) => {
-    if (pub.id === 'causal') return 2;
+    if (pub.id === 'causal') return 3;
+    if (pub.id === 'rcfa') return 2;
 
     if (
       /neurips|neural information processing systems/i.test(
@@ -71,9 +72,8 @@ export default function SelectedPublications({
         const p = meta.get(pub.id);
 
         return (
-          <Link
+          <article
             key={pub.id}
-            href={`/publications/#paper-${pub.id}`}
             className="flex gap-3 items-start rounded-2xl border border-violet-200/70 dark:border-violet-400/25 bg-[#fffcff] dark:bg-[#352749] p-3.5 hover:border-violet-400 hover:shadow-lg transition-all"
           >
             <div className="relative hidden sm:block shrink-0 w-24 h-20 rounded-lg overflow-hidden bg-violet-100 dark:bg-violet-800">
@@ -106,7 +106,7 @@ export default function SelectedPublications({
               </div>
 
               <h3 className="text-sm sm:text-base font-semibold leading-snug text-primary">
-                {pub.title}
+                <Link href={`/publications/#paper-${pub.id}`} className="hover:underline">{pub.title}</Link>
               </h3>
 
               <p className="text-xs text-neutral-500 dark:text-neutral-300">
@@ -116,8 +116,22 @@ export default function SelectedPublications({
               <p className="text-xs text-neutral-600 dark:text-neutral-300 line-clamp-2">
                 {zh ? p?.summaryZh : p?.summary}
               </p>
+              {p?.collaboration && <p className="text-[11px] leading-5 text-neutral-500 dark:text-neutral-400">{zh ? p.collaborationZh : p.collaboration}</p>}
+              {(p?.id === 'P4' || p?.id === 'P5') && <div className="flex flex-wrap gap-x-3 gap-y-1 pt-1 text-[11px] font-semibold text-violet-700 dark:text-violet-200">
+                {[
+                  {label: 'NeurIPS', href: p.conferencePage},
+                  {label: 'OpenReview', href: p.conferencePage ? p.url : undefined},
+                  {label: 'arXiv', href: p.arxiv},
+                  {label: 'PDF', href: p.pdf},
+                  {label: zh ? '项目主页' : 'Project', href: p.project},
+                  {label: zh ? '研究海报' : 'Poster', href: p.poster},
+                  {label: zh ? '演示文稿' : 'Slides', href: p.slides},
+                  {label: 'Code', href: p.code},
+                  {label: zh ? '交互实验' : 'Live Demo', href: p.demo},
+                ].filter(item => item.href).map(item => <a key={item.label} href={item.href} target="_blank" rel="noopener noreferrer" className="hover:underline">{item.label} ↗</a>)}
+              </div>}
             </div>
-          </Link>
+          </article>
         );
       })}
     </motion.section>

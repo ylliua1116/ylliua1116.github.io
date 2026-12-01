@@ -53,24 +53,34 @@
   status = {accepted},
   selected = {true},
   venue = {NeurIPS 2026 · Accepted},
-  description = {贯通网络干扰暴露建模、双重稳健评估和在线选择，实现黑盒网络稳态配置的因果可靠决策。},
+  description = {从受网络干扰影响的探索反馈中认证无探索稳态因果价值，并以乐观选择实现在线配置。},
   keywords = {因果推断, 网络干扰, 在线优化},
   preview = {/papers/P4-figure1-placeholder.svg},
-  booktitle = {Advances in Neural Information Processing Systems 2026},
-  url = {https://neurips.cc/Downloads/2026},
-  abstract = {Black-box networked controllers expose delayed steady-state telemetry and interacting local actions, complicating conventional causal evaluation. This work develops CAUSAL-UCB, linking interference-aware exposures, doubly robust estimators, confidence certificates, and optimistic online selection to improve steady-state network configurations.}
+  booktitle = {The Fortieth Annual Conference on Neural Information Processing Systems},
+  url = {https://openreview.net/forum?id=sO7mOWC5TC},
+  pdf = {https://arxiv.org/pdf/2611.09665},
+  code = {https://github.com/ylliua1116/causal-ucb},
+  arxiv = {https://arxiv.org/abs/2611.09665},
+  abstract = {Exploration can change both actions and steady-state context distributions, so exploratory rewards may misrank deployment configurations. CAUSAL-UCB combines an exposure-aware clipped doubly robust evaluator with calibrated predecision certificates and optimistic selection. The work establishes inference and deployment-loss lower bounds for predetermined exploration schedules, conditional regret guarantees, and an anytime finite-sample certificate in a restricted known-local-interference model. Paired-seed experiments and trace-driven studies examine reliability and deployment trade-offs.}
 }
 
-@unpublished{fedppo,
-  title = {Federated PPO for Cooperative Sensing Control in Maritime UAV–USV Networks},
-  author = {Yuli Liu and Xiaojuan Zhang},
+@misc{rcfa,
+  title = {Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT},
+  author = {Yuli Liu},
   year = {2026},
-  status = {pending},
-  selected = {false},
-  venue = {IEEE TVT · Decision pending},
-  description = {研究在异构 UAV–USV 约束下利用联邦强化学习协调海洋协同感知。},
-  keywords = {联邦强化学习, 海洋感知, 多智能体控制},
-  preview = {/papers/M1-figure1-placeholder.svg}
+  status = {preprint},
+  selected = {true},
+  venue = {arXiv:2611.39935 · Public preprint},
+  description = {揭示共享带宽下的贡献排序反转，利用按资源状态分层的配对船队 rollout，在队列与能量耦合约束下选择联邦策略更新。},
+  keywords = {联邦强化学习, 资源条件化聚合, 海洋物联网, 策略评估},
+  preview = {/papers/rcfa-concept.svg},
+  url = {https://arxiv.org/abs/2611.39935},
+  pdf = {https://arxiv.org/pdf/2611.39935},
+  arxiv = {https://arxiv.org/abs/2611.39935},
+  eprint = {2611.39935},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.NI},
+  abstract = {RCFA addresses maritime sensing with shared uplink capacity, finite batteries and sensing-induced backlog. It characterizes contribution-ranking reversal and evaluates uniform and proximal policy proposals using paired, resource-stratified fleet rollouts. Finite-candidate analysis bounds selection uncertainty. Across ten-seed short- and long-budget experiments, the method improves normalized discounted return over a longer-rollout FedProx control by 0.03855 and 0.05159 under matched simulator-slot and model-payload budgets. Transfer tests and weather-conditioned replay further characterize performance and cost.}
 }
 
 @unpublished{hff,

@@ -8,6 +8,8 @@ export type ResearchPaper = {
   keywords?: string[]; keywordsZh?: string[]; abstract?: string;
   arxiv?: string; pdf?: string; code?: string; citationCount?: number | null; citationUrl?: string;
   figureVerified?: boolean;
+  conferencePage?: string; project?: string; demo?: string; poster?: string; slides?: string;
+  collaboration?: string; collaborationZh?: string; legacyBibkey?: string;
 };
 // The data JSON is the editable master for manuscript labels and node associations.
 export const researchPapers: ResearchPaper[] = records as ResearchPaper[];
