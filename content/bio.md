@@ -4,4 +4,4 @@ My research brings together **causal decision learning and online optimization**
 
 My academic background includes Master's-level study in Smart Ocean Technology at the **University of Macau** (2024–2026). My earlier training is in Communication Engineering. [Explore my research agenda →](/research/)
 
-**PhD opportunities (2027 entry).** I am actively seeking fully funded PhD positions in causal decision-making, reliable learning, cooperative intelligence, and networked systems. I welcome enquiries from prospective supervisors and research groups working in related areas. Please feel free to [contact me](mailto:ylliua1116@gmail.com).
+**PhD opportunities (2027 entry).** I am actively seeking fully funded PhD positions in causal decision-making, reliable learning, cooperative intelligence, and networked systems. I am particularly interested in joining research groups that align with my research interests and would welcome the opportunity to discuss potential PhD positions with prospective supervisors.
