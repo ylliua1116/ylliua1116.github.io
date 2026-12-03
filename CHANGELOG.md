@@ -1,3 +1,9 @@
+## NEXUS branding — 2026-12-03
+
+- Replaced the legacy repository logo with a custom NEXUS vector wordmark and matching PNG.
+- Added the NEXUS navigation mark and refreshed browser and Apple touch icons.
+- Retained the existing bilingual R2 content, layout, deployment workflow, and original MIT license.
+
 ## Research update — 2026-12-01
 
 - Consolidated CAUSAL-UCB resources under the September 2026 acceptance news; kept the RCFA arXiv release as the separate November news item (both languages). Resource availability is current, not dated to September.
