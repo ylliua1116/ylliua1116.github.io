@@ -1,4 +1,12 @@
-# Academic Website
+# NEXUS · Yuli Liu's Academic Website
+
+<p align="center">
+  <img src="logo.svg" alt="NEXUS" width="360" />
+</p>
+
+**Connecting Ideas, Intelligence &amp; People.**
+
+NEXUS is the personal academic website identity of Yuli Liu. Its geometric hub represents connections across research ideas, intelligence, and the academic community.
 
 A minimalist academic website built with Next.js, TypeScript, and Tailwind CSS. Designed for clear presentation of research interests, publications, experience, and an academic CV.
 

@@ -63,7 +63,7 @@ export default function SiteStats({
         <div>
           <p className="font-serif font-semibold text-primary">Yuli Liu</p>
           <p className="mt-1 text-xs text-violet-600 dark:text-violet-200/75">
-            © 2026 · {zh ? "学术个人主页" : "Academic homepage"}
+            © 2026
           </p>
           {lastUpdated && (
             <p className="mt-2 text-xs text-neutral-500 dark:text-violet-200/75">

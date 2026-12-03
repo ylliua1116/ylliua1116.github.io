@@ -20,7 +20,7 @@
 ## 代表性成果
 
 - **NeurIPS 2026（已录用）** — Online Causal Configuration for Networked Systems via Doubly Robust Steady-State Learning.
-- **AIoTC 2025（已发表，最佳论文奖）** — Low-Altitude Task Offloading for UAV–USV Collaboration in Marine Edge-Enabled Networks.
+- **IEEE AIoTC 2025（已发表，最佳论文奖）** — Low-Altitude Task Offloading for UAV–USV Collaboration in Marine Edge-Enabled Networks.
 - **IEEE TIM 2025（已发表）** — PSO-Based Optimal Coverage Path Planning for Surface Defect Inspection of 3C Components With a Robotic Line Scanner.
 - **arXiv:2608.08110（公开预印本）** — Dependency-Aware HARQ and Link Adaptation for Wireless Transmission of Open-Vocabulary Scene Graphs.
 - **arXiv:2611.39935（公开预印本）** — Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT.

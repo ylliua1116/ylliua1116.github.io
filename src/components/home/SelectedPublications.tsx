@@ -117,19 +117,6 @@ export default function SelectedPublications({
                 {zh ? p?.summaryZh : p?.summary}
               </p>
               {p?.collaboration && <p className="text-[11px] leading-5 text-neutral-500 dark:text-neutral-400">{zh ? p.collaborationZh : p.collaboration}</p>}
-              {(p?.id === 'P4' || p?.id === 'P5') && <div className="flex flex-wrap gap-x-3 gap-y-1 pt-1 text-[11px] font-semibold text-violet-700 dark:text-violet-200">
-                {[
-                  {label: 'NeurIPS', href: p.conferencePage},
-                  {label: 'OpenReview', href: p.conferencePage ? p.url : undefined},
-                  {label: 'arXiv', href: p.arxiv},
-                  {label: 'PDF', href: p.pdf},
-                  {label: zh ? '项目主页' : 'Project', href: p.project},
-                  {label: zh ? '研究海报' : 'Poster', href: p.poster},
-                  {label: zh ? '演示文稿' : 'Slides', href: p.slides},
-                  {label: 'Code', href: p.code},
-                  {label: zh ? '交互实验' : 'Live Demo', href: p.demo},
-                ].filter(item => item.href).map(item => <a key={item.label} href={item.href} target="_blank" rel="noopener noreferrer" className="hover:underline">{item.label} ↗</a>)}
-              </div>}
             </div>
           </article>
         );

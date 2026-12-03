@@ -2,6 +2,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import ReactMarkdown from 'react-markdown';
 import { useMessages } from '@/lib/i18n/useMessages';
 
 export interface NewsItem {
@@ -43,9 +44,13 @@ export default function News({ items, title }: NewsProps) {
             </span>
 
             <div className="min-w-0 flex-1">
-              <p className="text-sm text-neutral-700 dark:text-neutral-300">
-                {item.content}
-              </p>
+              <div className="text-sm text-neutral-700 dark:text-neutral-300 leading-relaxed">
+                <ReactMarkdown components={{
+                  p: ({ children }) => <p>{children}</p>,
+                  strong: ({ children }) => <strong className="font-semibold text-primary">{children}</strong>,
+                  a: ({ children, href }) => <a href={href} target="_blank" rel="noopener noreferrer" className="text-violet-700 dark:text-violet-300 underline decoration-violet-300/60 underline-offset-2 hover:decoration-current">{children}</a>,
+                }}>{item.content}</ReactMarkdown>
+              </div>
 
               {item.links && item.links.length > 0 && (
                 <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1">

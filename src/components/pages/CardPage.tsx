@@ -47,8 +47,11 @@ export default function CardPage({ config, embedded = false }: { config: CardPag
                 )}
             </div>
 
-            <div className={`grid ${embedded ? "gap-4" : "gap-6"}`}>
-                {config.items.map((item, index) => (
+            {[{ items: config.items, title: undefined }, ...(config.service?.length ? [{ items: config.service, title: config.service_title }] : [])].map((group, groupIndex) => (
+              <section key={groupIndex} className={groupIndex ? "mt-10" : undefined}>
+                {group.title && <h2 className={`${embedded ? "text-xl" : "text-2xl"} font-serif font-bold text-primary mb-4`}>{group.title}</h2>}
+                <div className={`grid ${embedded ? "gap-4" : "gap-6"}`}>
+                {group.items.map((item, index) => (
                     <motion.div
                         key={index}
                         initial={{ opacity: 0, y: 20 }}
@@ -85,7 +88,9 @@ export default function CardPage({ config, embedded = false }: { config: CardPag
                         )}
                     </motion.div>
                 ))}
-            </div>
+                </div>
+              </section>
+            ))}
         </motion.div>
     );
 }

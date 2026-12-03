@@ -2,7 +2,7 @@
 title = "刘昱利"
 description = "刘昱利的学术个人主页：因果决策、无线通信与协同智能。"
 favicon = "/favicon.png"
-last_updated = "2026年10月"
+last_updated = "2026年12月"
 
 [author]
 name = "刘昱利"
@@ -35,7 +35,7 @@ target = "experience"
 href = "/experience"
 
 [[navigation]]
-title = "奖项"
+title = "荣誉与服务"
 type = "page"
 target = "awards"
 href = "/awards"

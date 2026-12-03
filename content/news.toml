@@ -1,67 +1,27 @@
 [[news]]
 date = "Nov 2026"
-content = "Released the RCFA preprint on resource-conditioned federated policy aggregation for maritime IoT."
+content = "Served as a **Reviewer** for **IEEE Transactions on Green Communications and Networking (TGCN)**."
 
-[[news.links]]
-label = "arXiv"
-url = "https://arxiv.org/abs/2611.39935"
+[[news]]
+date = "Nov 2026"
+content = "Released a preprint titled [**Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT**](https://arxiv.org/abs/2611.39935) (RCFA)."
 
 [[news]]
 date = "Oct 2026"
-content = "Launched YAO LAB · 爻间, an interactive I Ching laboratory connecting 64 hexagrams through six-bit geometry, probability experiments, classical texts, and optional AI-assisted reflection."
-
-[[news.links]]
-label = "Live Website"
-url = "https://ylliua1116.github.io/yao-lab/"
-
-[[news.links]]
-label = "GitHub"
-url = "https://github.com/ylliua1116/yao-lab"
+content = "Launched [**YAO LAB · 爻间**](https://ylliua1116.github.io/yao-lab/), an interactive I Ching laboratory connecting 64 hexagrams through six-bit geometry, probability experiments, classical texts, and optional AI-assisted reflection."
 
 [[news]]
 date = "Sep 2026"
-content = "CAUSAL-UCB, my work on online causal configuration for networked systems, was accepted at NeurIPS 2026. The paper, interactive project, research poster, reproducibility code and live demo are now available."
-
-[[news.links]]
-label = "NeurIPS"
-url = "https://neurips.cc/virtual/2026/poster/149162"
-
-[[news.links]]
-label = "OpenReview"
-url = "https://openreview.net/forum?id=sO7mOWC5TC"
-
-[[news.links]]
-label = "arXiv"
-url = "https://arxiv.org/abs/2611.09665"
-
-[[news.links]]
-label = "PDF"
-url = "https://arxiv.org/pdf/2611.09665"
-
-[[news.links]]
-label = "Project"
-url = "https://ylliua1116.github.io/causal-ucb/"
-
-[[news.links]]
-label = "Poster"
-url = "https://github.com/ylliua1116/causal-ucb/blob/main/docs/assets/poster/research-poster.pdf"
-
-[[news.links]]
-label = "Code"
-url = "https://github.com/ylliua1116/causal-ucb"
-
-[[news.links]]
-label = "Live Demo"
-url = "https://huggingface.co/spaces/ylliua1116/causal-ucb"
+content = "[**CAUSAL-UCB**](https://arxiv.org/abs/2611.09665), my work on online causal configuration for networked systems, was accepted at **NeurIPS 2026**. The [project website](https://ylliua1116.github.io/causal-ucb/) is now available."
 
 [[news]]
 date = "Aug 2026"
-content = "A preprint on dependency-aware HARQ for open-vocabulary scene graphs became publicly available on arXiv."
+content = "[**Dependency-Aware HARQ and Link Adaptation for Wireless Transmission of Open-Vocabulary Scene Graphs**](https://arxiv.org/abs/2608.08110) was submitted to **IEEE Transactions on Wireless Communications (TWC)**; a preprint is available on arXiv."
 
 [[news]]
 date = "Aug 2025"
-content = "My maritime UAV–USV task-offloading paper received the AIoTC 2025 Best Paper Award."
+content = "My [maritime UAV–USV task-offloading paper](https://doi.org/10.1109/AIoTC66747.2025.11198686) received the **IEEE AIoTC 2025 Best Paper Award**."
 
 [[news]]
 date = "Mar 2025"
-content = "My collaborative robotic inspection work appeared in IEEE Transactions on Instrumentation and Measurement."
+content = "My [collaborative robotic inspection work](https://doi.org/10.1109/TIM.2025.3552466) appeared in **IEEE Transactions on Instrumentation and Measurement**."

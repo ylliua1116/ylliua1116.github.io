@@ -7,7 +7,7 @@
     "shortZh": "无人机—无人艇协同卸载",
     "author": "Yuli Liu and Minghui Dai and Chenglong Dou and Peichun Li and Yuan Wu and Li Ping Qian",
     "year": 2025,
-    "venue": "AIoTC 2025 · Best Paper Award",
+    "venue": "IEEE AIoTC 2025 · Best Paper Award",
     "status": "published",
     "nodes": [
       "cooperate",
@@ -21,7 +21,7 @@
     "summary": "Formulates communication-aware UAV–USV task offloading as a Stackelberg game to coordinate computation and resource allocation in maritime edge networks.",
     "summaryZh": "通过 Stackelberg 博弈建模海上 UAV–USV 通信感知任务卸载，协调边缘计算与资源分配。",
     "entry": "inproceedings",
-    "booktitle": "AIoTC 2025",
+    "booktitle": "IEEE AIoTC 2025",
     "keywords": [
       "Stackelberg games",
       "UAV–USV",

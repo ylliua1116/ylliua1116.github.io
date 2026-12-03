@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useMemo, useRef, useCallback } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Disclosure } from '@headlessui/react';
@@ -181,12 +182,20 @@ export default function Navigation({
                 >
                   <Link
                     href="/"
-                    className="inline-flex items-center gap-2.5 text-xl lg:text-2xl font-serif font-semibold text-primary hover:text-accent transition-colors duration-200"
+                    className="inline-flex items-center gap-2 sm:gap-2.5 text-base sm:text-xl lg:text-2xl font-serif font-semibold text-primary hover:text-accent transition-colors duration-200"
                   >
-                    <span>
-                      {resolvedLocale === "zh" ? "Yuli Liu / 刘昱利" : effectiveSiteTitle}
+                    <Image
+                      src="/nexus-mark.svg"
+                      alt=""
+                      width={36}
+                      height={36}
+                      priority
+                      className="h-7 w-7 sm:h-9 sm:w-9 shrink-0"
+                    />
+                    <span className="flex flex-col leading-tight">
+                      <span>{resolvedLocale === "zh" ? "Yuli Liu / 刘昱利" : effectiveSiteTitle}</span>
+                      <span className="font-sans text-[9px] sm:text-[10px] font-semibold tracking-[0.24em] text-violet-600 dark:text-violet-300">NEXUS</span>
                     </span>
-
                   </Link>
                 </motion.div>
 

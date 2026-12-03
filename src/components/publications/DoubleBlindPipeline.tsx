@@ -25,7 +25,7 @@ export default function DoubleBlindPipeline() {
             <h2 className="font-serif font-bold text-primary text-xl sm:text-2xl">{zh ? 'ICLR 2027 · 审稿中' : 'ICLR 2027 · Under Review'}</h2>
             <p className="text-sm text-neutral-700 dark:text-neutral-200">{zh ? '四篇研究稿件 · ICLR 2027' : 'Four research manuscripts · ICLR 2027'}</p>
           </div>
-          <span className="inline-flex items-center gap-2 rounded-full border border-violet-300/70 dark:border-violet-300/40 bg-white/70 dark:bg-violet-200/10 px-3 py-2 text-xs font-semibold text-violet-800 dark:text-violet-100"><ShieldCheck size={16}/>{zh ? '投稿中 · 尚未录用' : 'Submitted · Not accepted'}</span>
+          <span className="inline-flex items-center gap-2 rounded-full border border-violet-300/70 dark:border-violet-300/40 bg-white/70 dark:bg-violet-200/10 px-3 py-2 text-xs font-semibold text-violet-800 dark:text-violet-100"><ShieldCheck size={16}/>{zh ? '双盲审稿中' : 'Under double-blind review'}</span>
         </div>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">

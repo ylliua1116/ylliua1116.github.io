@@ -1,67 +1,27 @@
 [[news]]
 date = "2026年11月"
-content = "RCFA 海洋物联网联邦策略聚合预印本在 arXiv 公开。"
+content = "担任 **IEEE Transactions on Green Communications and Networking (TGCN)** 的**审稿人（Reviewer）**。"
 
-[[news.links]]
-label = "arXiv"
-url = "https://arxiv.org/abs/2611.39935"
+[[news]]
+date = "2026年11月"
+content = "预印本 [**Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT**](https://arxiv.org/abs/2611.39935)（RCFA，面向队列与能量耦合海洋物联网的资源条件化联邦策略聚合）在 arXiv 公开。"
 
 [[news]]
 date = "2026年10月"
-content = "开发并上线 YAO LAB · 爻间，一个将《周易》六十四卦与六维二进制几何、概率实验、经典文本及 AI 辅助思考相结合的交互式数字实验室。"
-
-[[news.links]]
-label = "访问网站"
-url = "https://ylliua1116.github.io/yao-lab/"
-
-[[news.links]]
-label = "GitHub 源码"
-url = "https://github.com/ylliua1116/yao-lab"
+content = "开发并上线 [**YAO LAB · 爻间**](https://ylliua1116.github.io/yao-lab/)，一个将《周易》六十四卦与六维二进制几何、概率实验、经典文本及 AI 辅助思考相结合的交互式数字实验室。"
 
 [[news]]
 date = "2026年9月"
-content = "CAUSAL-UCB（网络化系统在线因果配置）获 NeurIPS 2026 录用。论文、交互式项目主页、研究海报、复现代码及在线演示现已公开。"
-
-[[news.links]]
-label = "NeurIPS"
-url = "https://neurips.cc/virtual/2026/poster/149162"
-
-[[news.links]]
-label = "OpenReview"
-url = "https://openreview.net/forum?id=sO7mOWC5TC"
-
-[[news.links]]
-label = "arXiv"
-url = "https://arxiv.org/abs/2611.09665"
-
-[[news.links]]
-label = "PDF"
-url = "https://arxiv.org/pdf/2611.09665"
-
-[[news.links]]
-label = "项目主页"
-url = "https://ylliua1116.github.io/causal-ucb/"
-
-[[news.links]]
-label = "Poster"
-url = "https://github.com/ylliua1116/causal-ucb/blob/main/docs/assets/poster/research-poster.pdf"
-
-[[news.links]]
-label = "Code"
-url = "https://github.com/ylliua1116/causal-ucb"
-
-[[news.links]]
-label = "在线演示"
-url = "https://huggingface.co/spaces/ylliua1116/causal-ucb"
+content = "[**CAUSAL-UCB**](https://arxiv.org/abs/2611.09665)（网络化系统在线因果配置）获 **NeurIPS 2026** 录用，[项目主页](https://ylliua1116.github.io/causal-ucb/)现已公开。"
 
 [[news]]
 date = "2026年8月"
-content = "关于开放词汇场景图依赖感知 HARQ的预印本在 arXiv 公开。"
+content = "论文 [**Dependency-Aware HARQ and Link Adaptation for Wireless Transmission of Open-Vocabulary Scene Graphs**](https://arxiv.org/abs/2608.08110) 已投稿至 **IEEE Transactions on Wireless Communications (TWC)**，预印本已在 arXiv 公开。"
 
 [[news]]
 date = "2025年8月"
-content = "我的无人机—无人艇协同任务卸载论文获得 AIoTC 2025 最佳论文奖。"
+content = "我的[无人机—无人艇协同任务卸载论文](https://doi.org/10.1109/AIoTC66747.2025.11198686)获得 **IEEE AIoTC 2025 最佳论文奖**。"
 
 [[news]]
 date = "2025年3月"
-content = "我参与的机器人检测研究发表于 IEEE Transactions on Instrumentation and Measurement。"
+content = "我参与的[机器人检测研究](https://doi.org/10.1109/TIM.2025.3552466)发表于 **IEEE Transactions on Instrumentation and Measurement**。"

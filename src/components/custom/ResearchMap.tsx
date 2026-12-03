@@ -153,15 +153,15 @@ export default function ResearchMap({ embedded = false }: { embedded?: boolean }
                 : "Select a node to explore its methods, research themes, and related papers."}
             </p>
             <p className="mt-3 text-[11px] font-semibold tracking-wide text-violet-700 dark:text-violet-200">
-              {zh ? "ICLR 2027 · 4 篇论文在审（以概括性研究方向显示）" : "ICLR 2027 · 4 manuscripts under review (broad research labels)"}
+              {zh ? "ICLR 2027 · 4 篇论文在审" : "ICLR 2027 · 4 manuscripts under review"}
             </p>
           </div>
 
         </div>
-        <div className="mt-7 grid grid-cols-1 sm:grid-cols-3 gap-3">
+        <div className="mt-7 grid grid-cols-1 sm:grid-cols-3 gap-x-3 gap-y-2.5">
           {stages.map((stage, stageIndex) => (
-            <div key={stage} className="relative rounded-[22px] border border-white/90 dark:border-violet-500/20 bg-white/80 dark:bg-[#392b54]/95 shadow-[0_6px_26px_rgba(77,46,121,.07)] p-3 sm:p-3.5 backdrop-blur-sm">
-              <div className="pb-3 mb-3 border-b border-violet-100 dark:border-white/10">
+            <div key={stage} className="relative rounded-[22px] border border-white/90 dark:border-violet-500/20 bg-white/80 dark:bg-[#392b54]/95 shadow-[0_6px_26px_rgba(77,46,121,.07)] p-3 sm:p-3.5 backdrop-blur-sm sm:grid sm:row-span-4 sm:grid-rows-subgrid sm:gap-y-2.5">
+              <div className="pb-3 mb-3 sm:mb-0 border-b border-violet-100 dark:border-white/10">
                 <div className="flex items-start gap-2">
                   <span className="shrink-0 flex items-center justify-center h-10 w-10 rounded-full border border-violet-300/70 dark:border-violet-300/40 bg-violet-100/80 dark:bg-violet-400/15 text-violet-800 dark:text-violet-100 font-serif text-lg font-bold">0{stageIndex + 1}</span>
                   <div className="min-w-0 flex-1">
@@ -170,13 +170,13 @@ export default function ResearchMap({ embedded = false }: { embedded?: boolean }
                   </div>
                 </div>
               </div>
-              <div className="space-y-2.5">
+              <div className="space-y-2.5 sm:contents sm:space-y-0">
                 {nodes.map((node, index) => node.stage === stage && (
                   <motion.button type="button" key={node.id} onClick={() => selectNode(index)}
                     whileHover={reducedMotion ? {} : { y: -3 }} whileTap={reducedMotion ? {} : { scale: .985 }}
                     aria-pressed={selected === index} aria-expanded={selected === index}
                     aria-controls={selected === index ? "research-node-detail" : undefined}
-                    className={`relative w-full text-left rounded-2xl border px-3 py-3 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 ${selected === index
+                    className={`relative flex flex-col items-stretch w-full sm:h-full text-left rounded-2xl border px-3 py-3 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-500 ${selected === index
                       ? "border-violet-500 bg-gradient-to-r from-violet-100 via-white to-fuchsia-50 dark:from-violet-900/65 dark:via-[#523669] dark:to-[#59376e] shadow-[0_12px_30px_rgba(124,58,237,.16)]"
                       : "border-violet-100 dark:border-violet-600/25 bg-[#fcfbff] dark:bg-[#45345e] hover:border-violet-400 hover:bg-violet-50 dark:hover:bg-[#3b2a53]"}`}
                   >
@@ -185,7 +185,7 @@ export default function ResearchMap({ embedded = false }: { embedded?: boolean }
                       <ArrowUpRight className="h-3.5 w-3.5 text-violet-500" aria-hidden="true" />
                     </span>
                     <span className="mt-1.5 block min-h-[38px] text-sm font-semibold leading-snug text-[#382454] dark:text-white">{name(node)}</span>
-                    <span className="mt-2 flex flex-wrap items-center gap-1.5">
+                    <span className="mt-auto pt-2 flex flex-wrap items-center gap-1.5">
                       {researchThemes.filter(topic => topic.nodes.includes(node.id)).slice(0, 2).map(topic => <span key={topic.id} title={zh ? topic.titleZh : topic.title} className="rounded-md border border-violet-300/40 dark:border-violet-300/20 bg-white/70 dark:bg-violet-200/15 px-1.5 py-0.5 text-[10px] font-semibold text-violet-700 dark:text-violet-200">{zh ? "研究" : "Theme"} · {topic.id === "selection" ? "R04" : `R${String(researchThemes.indexOf(topic)+1).padStart(2,"0")}`}</span>)}
                       {papersForNode(node.id).slice(0, 3).map((paper) => <span key={paper.id} title={`${paper.id} · ${paper.venue}`} className="rounded-md border border-violet-300/40 dark:border-violet-300/20 bg-violet-100/75 dark:bg-violet-200/15 px-1.5 py-0.5 text-[10px] font-semibold text-violet-700 dark:text-violet-100">{paper.id}</span>)}
                       {papersForNode(node.id).length > 3 && <span className="text-[10px] text-violet-600 dark:text-violet-200">+{papersForNode(node.id).length - 3}</span>}
@@ -200,7 +200,7 @@ export default function ResearchMap({ embedded = false }: { embedded?: boolean }
                   </motion.button>
                 ))}
               </div>
-              {stageIndex !== 2 && <div aria-hidden="true" className="hidden sm:flex absolute -right-[17px] z-20 top-1/2 h-8 w-8 items-center justify-center rounded-full border border-violet-200 bg-white text-violet-700 shadow-md"><ArrowRight className="h-4 w-4" /></div>}
+              {stageIndex !== 2 && <div aria-hidden="true" className="hidden sm:flex absolute -right-[17px] z-20 top-1/2 -translate-y-1/2 h-8 w-8 items-center justify-center rounded-full border border-violet-200 bg-white text-violet-700 shadow-md"><ArrowRight className="h-4 w-4" /></div>}
             </div>
           ))}
         </div>

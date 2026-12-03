@@ -27,4 +27,6 @@ export interface CardItem {
 export interface CardPageConfig extends BasePageConfig {
     type: 'card';
     items: CardItem[];
+    service_title?: string;
+    service?: CardItem[];
 }

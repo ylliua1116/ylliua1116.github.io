@@ -2,7 +2,7 @@
 title = "Yuli Liu"
 description = "Academic homepage of Yuli Liu: causal decision-making, wireless communications, and cooperative intelligence."
 favicon = "/favicon.png"
-last_updated = "October 2026"
+last_updated = "December 2026"
 
 [author]
 name = "Yuli Liu"
@@ -64,7 +64,7 @@ target = "experience"
 href = "/experience"
 
 [[navigation]]
-title = "Awards"
+title = "Awards & Service"
 type = "page"
 target = "awards"
 href = "/awards"
