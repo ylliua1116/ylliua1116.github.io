@@ -9,94 +9,96 @@ export interface ResearchTheme {
   nodes: string[];
 }
 
-/**
- * Broad, long-term research directions.
- * Not a one-to-one list of manuscripts.
- */
-
+// Research questions, not manuscript records.
 export const researchThemes: ResearchTheme[] = [
   {
-    id: 'frontiers',
-    title: 'Online Decisions & Optimization',
-    titleZh: '在线决策与优化',
-    description:
-      'Understanding adaptive decisions in dynamic and resource-constrained systems.',
-    descriptionZh:
-      '研究动态与资源受限系统中的自适应决策及优化方法。',
-    keywords: [
-      'Online learning',
-      'Optimization',
-      'Networked systems'
+    "id": "reliability",
+    "title": "Causal Evaluation & Reliable Decisions",
+    "titleZh": "因果评估与可靠决策",
+    "description": "How much can available evidence justify, and when should a system abstain or seek more information?",
+    "descriptionZh": "现有证据能支持怎样的决策，何时需要暂缓行动或获取更多信息？",
+    "keywords": [
+      "Causal inference",
+      "Uncertainty",
+      "Selection"
     ],
-    keywordsZh: [
-      '在线学习',
-      '优化方法',
-      '网络系统'
+    "keywordsZh": [
+      "因果推断",
+      "不确定性",
+      "选择"
     ],
-    nodes: ['decide', 'adapt', 'sags']
+    "nodes": [
+      "identify",
+      "agents",
+      "decide"
+    ]
   },
-
   {
-    id: 'reliability',
-    title: 'Causal Learning & Reliability',
-    titleZh: '因果学习与可靠性',
-    description:
-      'Studying robust learning and decision-making with imperfect information.',
-    descriptionZh:
-      '研究不完备信息环境下的稳健因果学习与可靠决策。',
-    keywords: [
-      'Causal learning',
-      'Uncertainty',
-      'Reliability'
+    "id": "selection",
+    "title": "Information Acquisition & Communication",
+    "titleZh": "信息获取与通信",
+    "description": "How should scarce verification, sensing and communication resources be allocated according to their decision value?",
+    "descriptionZh": "如何依据决策价值分配有限的核验、感知和通信资源？",
+    "keywords": [
+      "Adaptive acquisition",
+      "Semantic communication",
+      "Active sensing"
     ],
-    keywordsZh: [
-      '因果学习',
-      '不确定性',
-      '可靠性'
+    "keywordsZh": [
+      "自适应采集",
+      "语义通信",
+      "主动感知"
     ],
-    nodes: ['identify', 'decide']
+    "nodes": [
+      "agents",
+      "communicate",
+      "lowalt"
+    ]
   },
-
   {
-    id: 'adaptation',
-    title: 'Adaptive Learning Systems',
-    titleZh: '自适应学习系统',
-    description:
-      'Developing learning approaches for evolving data and changing environments.',
-    descriptionZh:
-      '探索面向动态数据与变化环境的持续学习和自适应方法。',
-    keywords: [
-      'Adaptive learning',
-      'Dynamic environments',
-      'Resource efficiency'
+    "id": "adaptation",
+    "title": "Learning Dynamics & Model Adaptation",
+    "titleZh": "学习动力学与模型适应",
+    "description": "When does additional computation or feedback improve a model or justify revisiting an earlier decision?",
+    "descriptionZh": "何时额外计算或反馈能够改善模型，或值得重新评估既有决策？",
+    "keywords": [
+      "Selective updates",
+      "Policy re-evaluation",
+      "Generative learning"
     ],
-    keywordsZh: [
-      '自适应学习',
-      '动态环境',
-      '资源效率'
+    "keywordsZh": [
+      "选择性更新",
+      "策略再评估",
+      "生成式学习"
     ],
-    nodes: ['adapt', 'decide']
+    "nodes": [
+      "adapt",
+      "decide",
+      "cooperate"
+    ]
   },
-
   {
-    id: 'selection',
-    title: 'Intelligent Decision Support',
-    titleZh: '智能决策支持',
-    description:
-      'Connecting predictive models with reliable decision-making in complex systems.',
-    descriptionZh:
-      '探索预测模型与可靠决策机制在复杂系统中的协同应用。',
-    keywords: [
-      'Predictive models',
-      'Decision intelligence',
-      'Complex systems'
+    "id": "frontiers",
+    "title": "Cooperative Intelligence & Networked Systems",
+    "titleZh": "协同智能与网络化系统",
+    "description": "How can distributed agents coordinate and act when their decisions alter shared resources and future opportunities?",
+    "descriptionZh": "分布式智能体的决策会改变共享资源与未来机会时，如何可靠协同？",
+    "keywords": [
+      "Federated learning",
+      "Online optimization",
+      "Edge systems"
     ],
-    keywordsZh: [
-      '预测模型',
-      '决策智能',
-      '复杂系统'
+    "keywordsZh": [
+      "联邦学习",
+      "在线优化",
+      "边缘系统"
     ],
-    nodes: ['agents', 'identify', 'decide']
+    "nodes": [
+      "cooperate",
+      "ocean",
+      "lowalt",
+      "sags",
+      "communicate"
+    ]
   }
 ];
-

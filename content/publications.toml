@@ -1,4 +1,4 @@
 type = "publication"
 title = "Publications & Research Outputs"
-description = "Selected journal papers, conference papers, preprints, and ongoing research."
+description = "Peer-reviewed publications, accepted papers and publicly available preprints."
 source = "publications.bib"

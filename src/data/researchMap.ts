@@ -7,189 +7,189 @@ export const nodes: ResearchNode[] = [
   {
     "id": "identify",
     "stage": "upstream",
-    "title": "Causal Identification",
-    "title_zh": "因果识别",
-    "eyebrow": "The evidence",
-    "eyebrow_zh": "识别因果证据",
-    "detail": "Distinguish the effect of an intervention from correlations in logged data, especially when one agent's action influences others.",
-    "detail_zh": "从观测数据中辨别干预带来的真实影响，尤其关注一个智能体的行动会影响其他节点的网络干扰情形。",
+    "title": "Causal Evidence & Evaluation",
+    "title_zh": "因果证据与评估",
+    "eyebrow": "What can be inferred?",
+    "eyebrow_zh": "能够推断什么？",
+    "detail": "Study identification and policy evaluation with incomplete observations, uneven causal support and interference. Distinguish reliable evidence from predictions and examine how estimation uncertainty affects the final decision.",
+    "detail_zh": "研究不完整观测、因果证据支持不均和网络干扰下的识别与策略评估，区分预测与可靠证据，并分析估计不确定性如何影响最终决策。",
     "tags": [
-      "Network interference",
-      "Counterfactuals",
-      "OPE"
+      "Causal inference",
+      "Off-policy evaluation",
+      "Uncertainty"
     ],
     "tags_zh": [
-      "网络干扰",
-      "反事实",
-      "离线策略评估"
+      "因果推断",
+      "离线策略评估",
+      "不确定性"
     ],
     "paper": "causal"
   },
   {
     "id": "agents",
     "stage": "upstream",
-    "title": "Proposals & Causal Selection",
-    "title_zh": "候选生成与因果选择",
-    "eyebrow": "From proposals to evidence",
-    "eyebrow_zh": "从候选到证据",
-    "detail": "Study how candidate actions from predictive models, ranking systems or LLM agents can be selected reliably with limited causal evidence. Generation is not causal verification.",
-    "detail_zh": "研究如何利用有限因果证据，从预测模型、排序系统或 LLM 智能体生成的候选行动中进行可靠选择。候选生成不等于因果验证。",
+    "title": "Decision-Relevant Evidence",
+    "title_zh": "决策相关证据",
+    "eyebrow": "What is worth checking?",
+    "eyebrow_zh": "哪些证据值得核验？",
+    "detail": "Investigate how candidate actions, noisy observations and model outputs can be evaluated under limited verification budgets. Related exploratory work studies active visual evidence under occlusion and the limits of language-model evaluation under ambiguity.",
+    "detail_zh": "研究有限核验预算下如何评估候选行动、带噪观测和模型输出；相关探索包括遮挡场景下的主动视觉证据，以及歧义条件下语言模型评估的局限。",
     "tags": [
-      "Action proposals",
-      "Causal critic",
-      "Research vision"
+      "Evidence acquisition",
+      "Candidate evaluation",
+      "Visual & language evidence"
     ],
     "tags_zh": [
-      "候选行动",
-      "因果校验",
-      "未来研究"
+      "证据获取",
+      "候选评估",
+      "视觉与语言证据"
     ],
     "paper": null
   },
   {
-    "id": "decide",
-    "stage": "upstream",
-    "title": "Reliable Decisions",
-    "title_zh": "可靠决策",
-    "eyebrow": "Learn → decide",
-    "eyebrow_zh": "从学习到决策",
-    "detail": "Connect identification, uncertainty and counterfactual evaluation to online action selection, regret and reliable deployment.",
-    "detail_zh": "将因果识别、不确定性和反事实评估连接到在线行动选择、遗憾界和可靠部署。",
-    "tags": [
-      "Online learning",
-      "Regret",
-      "Uncertainty"
-    ],
-    "tags_zh": [
-      "在线学习",
-      "遗憾界",
-      "不确定性"
-    ],
-    "paper": "causal"
-  },
-  {
-    "id": "cooperate",
-    "stage": "midstream",
-    "title": "Multi-Agent Coordination",
-    "title_zh": "多智能体协作",
-    "eyebrow": "Shared decisions",
-    "eyebrow_zh": "协同行动",
-    "detail": "Study how heterogeneous agents coordinate actions and share a changing environment instead of making decisions independently.",
-    "detail_zh": "研究能力不同的智能体如何在共享且不断变化的环境中协同行动，而不是各自独立优化。",
-    "tags": [
-      "Heterogeneity",
-      "Shared states",
-      "Games"
-    ],
-    "tags_zh": [
-      "异构性",
-      "共享环境",
-      "博弈"
-    ],
-    "paper": "offloading"
-  },
-  {
     "id": "communicate",
-    "stage": "midstream",
-    "title": "Decision-Relevant Communication",
-    "title_zh": "决策相关通信",
-    "eyebrow": "What matters to send",
-    "eyebrow_zh": "优先传输什么",
-    "detail": "Decide what to transmit, when to transmit it, and which semantic components deserve protection under limited bandwidth and latency budgets.",
-    "detail_zh": "在带宽和时延受限的条件下，选择何时通信、传输什么信息，以及应该重点保护哪些语义数据。",
+    "stage": "upstream",
+    "title": "Communication & Information Value",
+    "title_zh": "通信与信息价值",
+    "eyebrow": "What is worth transmitting?",
+    "eyebrow_zh": "哪些信息值得传输？",
+    "detail": "Study how task relevance, semantic dependencies, and link reliability determine the information to transmit or protect under bandwidth, latency and energy constraints.",
+    "detail_zh": "研究任务相关性、语义依赖及链路可靠性如何决定带宽、时延和能耗约束下值得传输或保护的信息。",
     "tags": [
-      "Semantic HARQ",
+      "Semantic communication",
       "Link adaptation",
       "Task value"
     ],
     "tags_zh": [
-      "语义 HARQ",
+      "语义通信",
       "链路自适应",
       "任务价值"
     ],
     "paper": "semantic"
   },
   {
-    "id": "adapt",
+    "id": "decide",
     "stage": "midstream",
-    "title": "Interference & Adaptation",
-    "title_zh": "网络干扰与适应",
-    "eyebrow": "Imperfect feedback",
-    "eyebrow_zh": "不完备反馈",
-    "detail": "Account for delayed feedback, interdependent actions and distribution shift as cooperative policies evolve after deployment.",
-    "detail_zh": "面向协作策略部署后的延迟反馈、行动相互依赖和分布变化，探索持续适应机制。",
+    "title": "Reliable Sequential Decisions",
+    "title_zh": "可靠序贯决策",
+    "eyebrow": "When is an action justified?",
+    "eyebrow_zh": "何时可以采取行动？",
+    "detail": "Study uncertainty-aware action selection and constrained online learning. Examine how evidence availability and action-dependent future states limit which policies can be compared and what guarantees are possible.",
+    "detail_zh": "研究不确定性感知的行动选择与约束在线学习，分析证据可用性及行动改变未来状态时，哪些策略可以比较以及能够获得何种保证。",
     "tags": [
-      "Delay",
-      "Drift",
-      "Adaptation"
+      "Online learning",
+      "Regret",
+      "Decision guarantees"
     ],
     "tags_zh": [
-      "延迟",
-      "漂移",
-      "在线适应"
+      "在线学习",
+      "遗憾分析",
+      "决策保证"
     ],
     "paper": "causal"
   },
   {
-    "id": "ocean",
-    "stage": "downstream",
-    "title": "Robotics & Maritime Sensing",
-    "title_zh": "机器人与海洋感知",
-    "eyebrow": "Real-world setting",
-    "eyebrow_zh": "真实场景",
-    "detail": "Use robotics inspection as an adjacent application and maritime UAV–USV sensing, task offloading and edge intelligence as core resource-constrained testbeds.",
-    "detail_zh": "以机器人检测作为相关应用，以海洋 UAV–USV 协同感知、任务卸载和边缘智能作为资源受限的主要验证场景。",
+    "id": "adapt",
+    "stage": "midstream",
+    "title": "Learning Dynamics & Adaptation",
+    "title_zh": "学习动力学与适应",
+    "eyebrow": "When is an update useful?",
+    "eyebrow_zh": "何时值得更新？",
+    "detail": "Study selective model updates and re-evaluation of prior decisions under delayed feedback, drift and limited computation. Related work on generative learning distinguishes statistical visibility, fitting difficulty and the value of an update.",
+    "detail_zh": "研究延迟反馈、分布漂移和计算受限条件下的选择性模型更新与既有决策复核；生成式学习相关研究区分统计可辨识性、拟合难度与更新价值。",
     "tags": [
-      "UAV–USV",
-      "Maritime IoT",
-      "Edge computing"
+      "Selective adaptation",
+      "Policy re-evaluation",
+      "Learning dynamics"
     ],
     "tags_zh": [
-      "无人机—无人艇",
+      "选择性适应",
+      "策略再评估",
+      "学习动力学"
+    ],
+    "paper": "causal"
+  },
+  {
+    "id": "cooperate",
+    "stage": "midstream",
+    "title": "Distributed & Cooperative Learning",
+    "title_zh": "分布式与协同学习",
+    "eyebrow": "How should agents coordinate?",
+    "eyebrow_zh": "智能体如何协作？",
+    "detail": "Study cooperative decisions and federated policy learning when agents share bandwidth, energy and sensing tasks. Investigate when locally useful updates remain useful at the system level.",
+    "detail_zh": "研究智能体共享带宽、能量和感知任务时的协同决策与联邦策略学习，分析局部有效的更新何时仍对系统整体有益。",
+    "tags": [
+      "Federated learning",
+      "Multi-agent coordination",
+      "Shared resources"
+    ],
+    "tags_zh": [
+      "联邦学习",
+      "多智能体协作",
+      "共享资源"
+    ],
+    "paper": "offloading"
+  },
+  {
+    "id": "ocean",
+    "stage": "downstream",
+    "title": "Maritime Edge & Robotic Sensing",
+    "title_zh": "海洋边缘智能与机器人感知",
+    "eyebrow": "System testbeds",
+    "eyebrow_zh": "系统验证场景",
+    "detail": "Use maritime sensing, UAV–USV offloading and robotic inspection as application settings for resource-aware coordination and perception. Distinguish computational evaluation from physical deployment.",
+    "detail_zh": "以海洋感知、无人机—无人艇任务卸载及机器人检测作为资源感知协作与感知的应用场景，区分计算实验与真实部署。",
+    "tags": [
+      "Maritime IoT",
+      "Edge computing",
+      "Robotic inspection"
+    ],
+    "tags_zh": [
       "海洋物联网",
-      "边缘计算"
+      "边缘计算",
+      "机器人检测"
     ],
     "paper": "offloading"
   },
   {
     "id": "lowalt",
     "stage": "downstream",
-    "title": "Low-Altitude Networks",
-    "title_zh": "低空网络",
-    "eyebrow": "Aerial coordination",
-    "eyebrow_zh": "低空协同",
-    "detail": "Airborne sensing and mobile edge devices motivate coordination under limited energy, unpredictable links and changing task demands.",
-    "detail_zh": "空中感知与移动边缘设备需要应对有限能量、不稳定链路和不断变化的任务需求。",
+    "title": "Autonomous & Mobile Systems",
+    "title_zh": "自主与移动系统",
+    "eyebrow": "Decisions under partial observability",
+    "eyebrow_zh": "部分可观测下的决策",
+    "detail": "Explore how mobile and autonomous agents acquire information and coordinate under partial observability, time constraints and changing environments. A research direction includes decision-relevant sensing for occluded scenes.",
+    "detail_zh": "探索移动与自主智能体在部分可观测、时间约束和动态环境下的信息获取与协作；研究方向包括遮挡场景中的决策相关感知。",
     "tags": [
-      "UAVs",
-      "Wireless sensing",
-      "Edge AI"
+      "Mobile agents",
+      "Active sensing",
+      "Partial observability"
     ],
     "tags_zh": [
-      "无人机",
-      "无线感知",
-      "边缘智能"
+      "移动智能体",
+      "主动感知",
+      "部分可观测"
     ],
     "paper": "offloading"
   },
   {
     "id": "sags",
     "stage": "downstream",
-    "title": "SAG-S Networks",
-    "title_zh": "空天地海一体化网络",
-    "eyebrow": "Longer-term vision",
-    "eyebrow_zh": "长期研究愿景",
-    "detail": "Extend causally reliable cooperative intelligence to links that span satellite, aerial, terrestrial and maritime domains. This is a proposed research direction, not a deployed system.",
-    "detail_zh": "探索跨卫星、空中、地面和海上链路的因果可靠协同智能。这是未来研究愿景，并非已经部署的系统。",
+    "title": "Heterogeneous Network Optimization",
+    "title_zh": "异构网络优化",
+    "eyebrow": "Resource-constrained infrastructure",
+    "eyebrow_zh": "资源受限的网络基础设施",
+    "detail": "Investigate routing, inventory-aware resource allocation and communication reliability in heterogeneous networks, including secure key delivery. Cross-domain integration is a longer-term research direction.",
+    "detail_zh": "研究异构网络中的路由、库存感知资源分配及通信可靠性，包括安全密钥交付；跨域网络融合是长期研究方向。",
     "tags": [
-      "Cross-domain links",
-      "Heterogeneous agents",
-      "Vision"
+      "Routing",
+      "Resource allocation",
+      "Secure communication"
     ],
     "tags_zh": [
-      "跨域链路",
-      "异构智能体",
-      "未来方向"
+      "路由",
+      "资源分配",
+      "安全通信"
     ],
     "paper": null
   }

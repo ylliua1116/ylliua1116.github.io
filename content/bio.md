@@ -1,7 +1,7 @@
-My work centers on **causally reliable decision-making for wireless networked intelligence**. I study how distributed agents learn, communicate, and act under interference, resource constraints, and imperfect feedback.
+My research focuses on **reliable learning and decision-making under information and resource constraints**. I ask how intelligent systems can learn, evaluate and act when observations are incomplete, verification is costly, and actions change future opportunities.
 
-My research brings together **causal decision learning and online optimization**, **communication-aware cooperative intelligence**, and **heterogeneous wireless networks**, with applications including UAV–USV collaboration and maritime edge systems.
+I study **causal evaluation and sequential decisions**, **information acquisition and model adaptation**, and **communication-aware cooperative intelligence**. Wireless edge and autonomous systems motivate these questions; related explorations in generative learning, active visual sensing and language-model evaluation examine how evidence and model outputs support reliable decisions.
 
-My academic background includes Master's-level study in Smart Ocean Technology at the **University of Macau** (2024–2026). My earlier training is in Communication Engineering. [Explore my research agenda →](/research/)
+My background is in Communication Engineering and Smart Ocean Technology (M.Sc., University of Macau, 2024–2026). [Explore my research agenda →](/research/)
 
-**PhD opportunities (2027 entry).** I am actively seeking fully funded PhD positions in causal decision-making, reliable learning, cooperative intelligence, and networked systems. I am particularly interested in joining research groups that align with my research interests and would welcome the opportunity to discuss potential PhD positions with prospective supervisors.
+**PhD opportunities (2027 entry).** I am seeking funded PhD opportunities in reliable machine learning, causal and sequential decision-making, and intelligent autonomous or networked systems. I welcome discussions with prospective supervisors working on these questions.

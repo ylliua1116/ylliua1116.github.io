@@ -22,7 +22,6 @@ import { nodes } from '@/data/researchMap';
 
 import { useLocaleStore } from '@/lib/stores/localeStore';
 
-import DoubleBlindPipeline from '@/components/publications/DoubleBlindPipeline';
 
 
 
@@ -35,8 +34,6 @@ const groups = [
   { key:'accepted', en:'Accepted', zh:'已录用', desc:'Accepted for a research venue; final publication details may follow', descZh:'已获得录用决定，正式出版信息可能尚待更新' },
 
   { key:'preprint', en:'Public Preprints', zh:'公开预印本', desc:'Publicly available, not equivalent to an accepted peer-reviewed article', descZh:'已公开但不等同于同行评审正式录用' },
-
-  { key:'pending', en:'Manuscripts · Decision Pending', zh:'在投与审稿中稿件', desc:'Non-archival manuscripts; decisions are not implied', descZh:'尚未收到决定的非正式出版稿件；不代表已录用' }
 
 ] as const;
 
@@ -58,7 +55,7 @@ export default function PublicationsList({ config, publications, embedded=false 
 
   const master = useMemo(()=>new Map(researchPapers.map(p=>[p.bibkey,p])),[]);
 
-  const all = useMemo(()=>publications.filter(p=>!query || [p.title, ...p.authors.map(a=>a.name),p.venue||'',p.description||'',...(p.keywords||[])].join(' ').toLowerCase().includes(query.toLowerCase())),[publications,query]);
+  const all = useMemo(()=>publications.filter(p=>['published','accepted','preprint'].includes(p.status)).filter(p=>!query || [p.title, ...p.authors.map(a=>a.name),p.venue||'',p.description||'',...(p.keywords||[])].join(' ').toLowerCase().includes(query.toLowerCase())),[publications,query]);
 
   const matching = all.filter(p=>group==='all' || p.status===group);
 
@@ -114,7 +111,7 @@ export default function PublicationsList({ config, publications, embedded=false 
 
           const typeLabel=pub.type==='journal'?(zh?'期刊 Journal':'Journal'):pub.type==='conference'?(zh?'会议 Conference':'Conference'):pub.status==='preprint'?'arXiv Preprint':(zh?'稿件 Manuscript':'Manuscript');
 
-          const statusLabel={published:zh?'已发表':'Published',accepted:zh?'已录用':'Accepted',preprint:zh?'预印本':'Public preprint',pending:zh?'等待结果':'Decision pending'}[g.key];
+          const statusLabel={published:zh?'已发表':'Published',accepted:zh?'已录用':'Accepted',preprint:zh?'预印本':'Public preprint'}[g.key];
 
           const description=zh?(meta?.summaryZh||pub.description):(meta?.summary||pub.description);
 
@@ -229,9 +226,8 @@ export default function PublicationsList({ config, publications, embedded=false 
 
     })}
 
-    {(group === 'all' || group === 'pending') && (!query || 'iclr 2027 under review double blind causal online decision research'.includes(query.toLowerCase()) || '双盲审稿 研究方向'.includes(query)) && <DoubleBlindPipeline/>}
 
-    {!matching.length && group !== 'all' && group !== 'pending' && <p className="text-sm text-neutral-500 py-12 text-center">{zh?'没有匹配的论文。':'No matching research outputs.'}</p>}
+    {!matching.length && <p className="text-sm text-neutral-500 py-12 text-center">{zh?'没有匹配的论文。':'No matching research outputs.'}</p>}
 
   </section>;
 

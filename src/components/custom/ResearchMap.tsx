@@ -18,57 +18,24 @@ const stageLabels: Record<Stage, {
   taglineZh: string;
 }> = {
   upstream: {
-    en: "CAUSAL + LLM",
-    zh: "因果决策与大模型",
-    tagline: "UPSTREAM / UNDERSTAND",
-    taglineZh: "上游 · 理解与决策",
+    en: "EVIDENCE & INFORMATION",
+    zh: "证据与信息",
+    tagline: "UNDERSTAND",
+    taglineZh: "上游 · 识别与获取",
   },
   midstream: {
-    en: "COOPERATIVE INTELLIGENCE",
-    zh: "协同智能",
-    tagline: "MIDSTREAM / COORDINATE",
-    taglineZh: "中游 · 通信与协同",
+    en: "LEARNING & DECISIONS",
+    zh: "学习与决策",
+    tagline: "LEARN & ACT",
+    taglineZh: "中游 · 学习与行动",
   },
   downstream: {
     en: "NETWORKED SYSTEMS",
     zh: "异构网络系统",
-    tagline: "DOWNSTREAM / DEPLOY",
-    taglineZh: "下游 · 网络与部署",
+    tagline: "SYSTEMS",
+    taglineZh: "下游 · 系统与应用",
   },
 };
-
-// Public-safe display labels for four ICLR 2027 manuscripts.
-// These are broad research descriptors, NOT the anonymous paper titles.
-// Keep this mapping consistent with the actual four submissions.
-const iclrInReview = [
-  {
-    key: "iclr-proposals",
-    node: "agents",
-    en: "Evidence-aware decision selection",
-    zh: "证据感知的决策选择",
-  },
-  {
-    key: "iclr-reliability",
-    node: "decide",
-    en: "Reliable causal decision-making",
-    zh: "可靠因果决策",
-  },
-  {
-    key: "iclr-adaptation",
-    node: "adapt",
-    en: "Learning with imperfect feedback",
-    zh: "不完备反馈下的学习",
-  },
-  {
-    key: "iclr-routing",
-    node: "sags",
-    en: "Online optimization in dynamic networks",
-    zh: "动态网络中的在线优化",
-  },
-] as const;
-
-const iclrForNode = (nodeId: string) =>
-  iclrInReview.filter((work) => work.node === nodeId);
 
 export default function ResearchMap({ embedded = false }: { embedded?: boolean }) {
   const locale = useLocaleStore((state) => state.locale);
@@ -121,7 +88,6 @@ export default function ResearchMap({ embedded = false }: { embedded?: boolean }
 
   const active = nodes[selected ?? 0];
   const currentPapers = papersForNode(active.id);
-  const currentIclr = iclrForNode(active.id);
   const name = (node: typeof active) => zh ? node.title_zh : node.title;
   const change = (delta: number) => {
     if (selected === null) return;
@@ -146,14 +112,11 @@ export default function ResearchMap({ embedded = false }: { embedded?: boolean }
         <div className="flex flex-wrap items-end justify-between gap-5 mt-4">
           <div className="max-w-3xl">
             <h2 className="font-serif text-2xl sm:text-3xl font-semibold tracking-tight text-[#2c1a4b] dark:text-white">
-              {zh ? "从因果决策到可信网络智能" : "From causal decisions to networked intelligence"}
+              {zh ? "从可靠证据到可靠行动" : "From reliable evidence to reliable action"}
             </h2>
             <p className="mt-3 text-sm sm:text-base leading-relaxed text-violet-950/70 dark:text-violet-100/75">
               {zh ? "点击研究节点，探索方法、主题与相关论文。"
                 : "Select a node to explore its methods, research themes, and related papers."}
-            </p>
-            <p className="mt-3 text-[11px] font-semibold tracking-wide text-violet-700 dark:text-violet-200">
-              {zh ? "ICLR 2027 · 4 篇论文在审" : "ICLR 2027 · 4 manuscripts under review"}
             </p>
           </div>
 
@@ -186,16 +149,10 @@ export default function ResearchMap({ embedded = false }: { embedded?: boolean }
                     </span>
                     <span className="mt-1.5 block min-h-[38px] text-sm font-semibold leading-snug text-[#382454] dark:text-white">{name(node)}</span>
                     <span className="mt-auto pt-2 flex flex-wrap items-center gap-1.5">
-                      {researchThemes.filter(topic => topic.nodes.includes(node.id)).slice(0, 2).map(topic => <span key={topic.id} title={zh ? topic.titleZh : topic.title} className="rounded-md border border-violet-300/40 dark:border-violet-300/20 bg-white/70 dark:bg-violet-200/15 px-1.5 py-0.5 text-[10px] font-semibold text-violet-700 dark:text-violet-200">{zh ? "研究" : "Theme"} · {topic.id === "selection" ? "R04" : `R${String(researchThemes.indexOf(topic)+1).padStart(2,"0")}`}</span>)}
+                      {researchThemes.filter(topic => topic.nodes.includes(node.id)).slice(0, 2).map(topic => <span key={topic.id} title={zh ? topic.titleZh : topic.title} className="rounded-md border border-violet-300/40 dark:border-violet-300/20 bg-white/70 dark:bg-violet-200/15 px-1.5 py-0.5 text-[10px] font-semibold text-violet-700 dark:text-violet-200">{zh ? "研究" : "Theme"} · {`R${String(researchThemes.indexOf(topic)+1).padStart(2,"0")}`}</span>)}
                       {papersForNode(node.id).slice(0, 3).map((paper) => <span key={paper.id} title={`${paper.id} · ${paper.venue}`} className="rounded-md border border-violet-300/40 dark:border-violet-300/20 bg-violet-100/75 dark:bg-violet-200/15 px-1.5 py-0.5 text-[10px] font-semibold text-violet-700 dark:text-violet-100">{paper.id}</span>)}
                       {papersForNode(node.id).length > 3 && <span className="text-[10px] text-violet-600 dark:text-violet-200">+{papersForNode(node.id).length - 3}</span>}
-                      {iclrForNode(node.id).map(work => (
-                        <span key={work.key} title={zh ? work.zh : work.en}
-                          className="rounded-md border border-violet-400/45 bg-violet-100/80 dark:bg-violet-400/20 px-1.5 py-0.5 text-[10px] font-semibold text-violet-800 dark:text-violet-100">
-                          ICLR &apos;27
-                        </span>
-                      ))}
-                      {!papersForNode(node.id).length && !iclrForNode(node.id).length && <span className="text-[10px] text-violet-400 dark:text-violet-300/60">{zh ? "探索方向" : "Exploratory"}</span>}
+                      {!papersForNode(node.id).length && <span className="text-[10px] text-violet-400 dark:text-violet-300/60">{zh ? "在研主题" : "Research focus"}</span>}
                     </span>
                   </motion.button>
                 ))}
@@ -235,26 +192,13 @@ export default function ResearchMap({ embedded = false }: { embedded?: boolean }
               <p className="mt-2 max-w-4xl text-sm sm:text-base leading-7 text-[#594b6c] dark:text-violet-100/80">{zh ? active.detail_zh : active.detail}</p>
               <div className="mt-4 flex flex-wrap gap-2">{(zh ? active.tags_zh : active.tags).map((tag) => <span key={tag} className="rounded-full border border-violet-200 dark:border-violet-500/30 bg-violet-50 dark:bg-violet-500/10 px-3 py-1 text-xs text-violet-700 dark:text-violet-200">{tag}</span>)}</div>
               <div className="mt-5 border-t border-violet-100 dark:border-white/10 pt-4">
-                <div className="mb-3 flex flex-wrap items-center gap-2 text-xs font-semibold text-violet-700 dark:text-violet-200"><span>{zh ? "相关成果与在投稿件" : "RELATED WORK & MANUSCRIPTS"}</span><span className="rounded-full border border-violet-300/40 px-2 py-0.5 text-[10px]">{currentPapers.length + currentIclr.length}</span></div>
+                <div className="mb-3 flex flex-wrap items-center gap-2 text-xs font-semibold text-violet-700 dark:text-violet-200"><span>{zh ? "相关公开成果" : "RELATED PUBLIC OUTPUTS"}</span><span className="rounded-full border border-violet-300/40 px-2 py-0.5 text-[10px]">{currentPapers.length}</span></div>
                 {currentPapers.length ? <div className="flex flex-col gap-2">{currentPapers.map(paper => <div key={paper.id} className="flex items-start gap-2 rounded-xl bg-violet-50/80 dark:bg-violet-300/10 border border-violet-200/40 dark:border-violet-300/15 px-2.5 py-2">
                   <span className="shrink-0 rounded-md border border-violet-300/60 dark:border-violet-300/25 px-1.5 py-0.5 font-mono text-[11px] text-violet-700 dark:text-violet-200">{paper.id}</span>
                   <div className="min-w-0 flex-1"><Link href={`/publications/#paper-${paper.bibkey}`} className="text-xs sm:text-sm font-medium text-[#453060] dark:text-violet-100 hover:underline">{zh ? paper.shortZh : paper.short} ↗</Link><div className="mt-0.5 text-[11px] text-violet-700/70 dark:text-violet-200/70">{paper.venue} · {({published:zh ? "已发表":"Published", accepted:zh ? "已录用":"Accepted", preprint:zh ? "公开预印本":"Public preprint", pending:zh ? "在投 / 审稿中":"Pending decision"} as Record<string,string>)[paper.status]}</div></div>
                   {paper.url && <a href={paper.url} target="_blank" rel="noopener noreferrer" aria-label={`${paper.short} external publication link`} className="shrink-0 p-1.5 text-violet-700 dark:text-violet-200 hover:opacity-75"><ArrowUpRight className="w-4 h-4" /></a>}
                 </div>)}</div>
-                  : currentIclr.length ? null : <p className="text-sm text-[#756985] dark:text-violet-300/80">{zh ? "关联研究主题" : "Research themes"}</p>}
-                {currentIclr.length > 0 && (
-                  <div className="mt-3 flex flex-col gap-2">
-                    {currentIclr.map(work => (
-                      <div key={work.key} className="flex items-start gap-2 rounded-xl border border-violet-300/50 bg-violet-50/80 dark:bg-violet-300/10 px-2.5 py-2">
-                        <span className="shrink-0 rounded-md border border-violet-300/60 px-1.5 py-0.5 font-mono text-[11px] text-violet-700 dark:text-violet-200">ICLR &apos;27</span>
-                        <div className="min-w-0 flex-1">
-                          <div className="text-xs sm:text-sm font-medium text-[#453060] dark:text-violet-100">{zh ? work.zh : work.en}</div>
-                          <div className="mt-0.5 text-[11px] text-violet-700/70 dark:text-violet-200/70">{zh ? "ICLR 2027 · 在审 · 仅展示宽泛主题" : "ICLR 2027 · Under review · Broad research descriptor"}</div>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                )}
+                  : <p className="text-sm text-[#756985] dark:text-violet-300/80">{zh ? "当前研究主题，暂无关联公开成果" : "Research focus; no linked public output yet"}</p>}
               </div>
               {researchThemes.some(topic => topic.nodes.includes(active.id)) && (
                 <div className="mt-4 rounded-xl border border-dashed border-violet-300/70 dark:border-violet-400/40 bg-violet-50/55 dark:bg-violet-400/5 p-3">
@@ -276,8 +220,8 @@ export default function ResearchMap({ embedded = false }: { embedded?: boolean }
           )}
         </AnimatePresence>
         <div className="mt-5 flex flex-wrap justify-between items-center gap-3 text-xs text-violet-600 dark:text-violet-200/80">
-          <span>{zh ? "" : ""}</span>
-          <Link href="/research/" className="inline-flex items-center gap-1 font-semibold hover:underline">{zh ? "完整研究框架与论文 →" : "Full research framework & papers"}<ArrowUpRight className="w-3.5 h-3.5" /></Link>
+          <span>{zh ? "研究主题与公开成果分开展示" : "Research themes and public outputs are shown separately"}</span>
+          {embedded && <Link href="/research/" className="inline-flex items-center gap-1 font-semibold hover:underline">{zh ? "完整研究框架与论文 →" : "Full research framework & papers"}<ArrowUpRight className="w-3.5 h-3.5" /></Link>}
         </div>
       </div>
     </section>

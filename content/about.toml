@@ -3,9 +3,9 @@ title = "About"
 
 [profile]
 research_interests = [
-  "Causal Decision-Making",
-  "Communication-Aware Intelligence",
-  "Heterogeneous Wireless Networks"
+  "Causal & Sequential Decision-Making",
+  "Information Acquisition & Adaptive Learning",
+  "Cooperative & Networked Intelligence"
 ]
 
 [[sections]]

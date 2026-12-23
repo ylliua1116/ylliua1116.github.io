@@ -1,3 +1,7 @@
+## Research Interests
+
+Reliable learning and decision-making under information and resource constraints, including causal evaluation, adaptive evidence acquisition, selective model adaptation and cooperative intelligence.
+
 ## Education
 
 **University of Macau** — M.Sc., Smart Ocean Technology  
@@ -25,7 +29,6 @@
 - **arXiv:2608.08110 (Public Preprint)** — Dependency-Aware HARQ and Link Adaptation for Wireless Transmission of Open-Vocabulary Scene Graphs.
 - **arXiv:2611.39935 (Public Preprint)** — Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT.
 
-Non-archival manuscripts with pending decisions are listed separately in Publications.
 
 
 ## Competencies

@@ -1,7 +1,7 @@
 
 "use client";
 
-import Image from "next/image";
+import ResearchMap from "./ResearchMap";
 import Link from "next/link";
 
 import { useLocaleStore } from "@/lib/stores/localeStore";
@@ -28,14 +28,6 @@ const statusLabel = (
     pending: zh ? "在投 / 审稿中" : "Pending decision",
   }[status]);
 
-// Four ICLR 2027 manuscripts displayed separately
-// in ResearchMap.tsx. They are not included in
-// visibleResearchPapers.
-//
-// Remove this additional count if those manuscripts
-// are later added to researchPapers.ts to avoid
-// double-counting.
-const additionalIclrPending = 4;
 
 export default function ResearchFramework() {
   const locale = useLocaleStore((s) => s.locale);
@@ -61,11 +53,6 @@ export default function ResearchFramework() {
     preprint: visibleResearchPapers.filter(
       (p) => p.status === "preprint"
     ).length,
-
-    pending:
-      visibleResearchPapers.filter(
-        (p) => p.status === "pending"
-      ).length + additionalIclrPending,
   };
 
   return (
@@ -74,7 +61,7 @@ export default function ResearchFramework() {
       aria-label={
         zh
           ? "九节点科研路线与论文"
-          : "Research agenda and manuscripts"
+          : "Research agenda and public outputs"
       }
     >
       {/* ============================= */}
@@ -92,8 +79,8 @@ export default function ResearchFramework() {
 
         <p className="mt-3 max-w-3xl text-sm sm:text-base leading-7 text-neutral-600 dark:text-neutral-300">
           {zh
-            ? "从因果决策、通信协作到异构网络，九个研究节点串联现有成果与持续探索的方向。"
-            : "Nine connected questions, from causal decisions to network cooperation and heterogeneous systems. Explore how publications and ongoing work connect to each research theme."}
+            ? "从证据获取到学习与决策，再到网络化系统应用。九个节点组织公开成果和持续研究的问题。"
+            : "Nine connected questions, from evidence acquisition to learning and decisions, and then to networked systems. Public outputs and ongoing research questions are distinguished."}
         </p>
       </header>
 
@@ -101,56 +88,10 @@ export default function ResearchFramework() {
       {/* Research framework diagram    */}
       {/* ============================= */}
 
-      <figure className="overflow-hidden rounded-[24px] border border-violet-200 dark:border-violet-400/30 shadow-[0_18px_55px_-32px_rgba(93,57,139,.25)] bg-[#f8f4ff] dark:bg-[#392a50]">
-        <div
-          className={zh
-            ? "overflow-auto max-h-[720px] scroll-smooth"
-            : "overflow-x-auto scroll-smooth"
-          }
-          tabIndex={0}
-          aria-label={
-            zh
-              ? "科研图可滚动查看"
-              : "Scrollable research map"
-          }
-        >
-        <Image
-          src={
-            zh
-              ? "/research-overview-zh.svg"
-              : "/research-trajectory-hd.webp"
-            }
-            alt={
-              zh
-                ? "九节点三阶段科研路线图"
-                : "Research Trajectory — Nine Research Nodes Across Three Stages"
-            }
-            width={zh ? 1600 : 3780}
-            height={zh ? 1510 : 1915}
-            sizes="(max-width: 768px) 100vw, 1400px"
-            unoptimized
-            className="block min-w-[740px] w-full h-auto"
-          />
-        </div>
-
-        <figcaption className="flex flex-wrap items-center justify-between gap-2 border-t border-violet-200 dark:border-violet-400/25 px-4 sm:px-6 py-3 text-xs text-violet-800 dark:text-violet-200">
-          <span>
-            {zh
-              ? "九节点研究图 · 可滚动查看"
-              : "Nine-node research map · scroll to explore"}
-          </span>
-
-          <a
-            href={zh ? "下载研究图" : "Download HD Figure"}
-
-            download
-            className="inline-flex gap-1 items-center font-semibold hover:underline"
-          >
-            <FileImage size={14} />
-            {zh ? "下载矢量图" : "Download SVG"}
-          </a>
-        </figcaption>
-      </figure>
+      <ResearchMap />
+      <div className="flex justify-end text-xs font-semibold text-violet-700 dark:text-violet-200">
+        <a href={zh ? "/research-overview-zh.svg" : "/research-overview.svg"} download className="inline-flex items-center gap-1 hover:underline"><FileImage size={14}/>{zh ? "下载研究框架矢量图" : "Download research framework (SVG)"}</a>
+      </div>
 
       {/* =================================== */}
       {/* Supporting papers accordion         */}
@@ -180,8 +121,8 @@ export default function ResearchFramework() {
 
             <span className="block text-xs text-neutral-600 dark:text-neutral-300 mt-1">
               {zh
-                ? `${counts.published} 已发表 · ${counts.accepted} 已录用 · ${counts.preprint} 预印本 · ${counts.pending} 在投/在审`
-                : `${counts.published} published · ${counts.accepted} accepted · ${counts.preprint} preprint · ${counts.pending} pending`}
+                ? `${counts.published} 已发表 · ${counts.accepted} 已录用 · ${counts.preprint} 预印本`
+                : `${counts.published} published · ${counts.accepted} accepted · ${counts.preprint} preprint`}
             </span>
           </span>
 

@@ -1,34 +1,17 @@
-The research program follows one central question: **how can intelligent networked systems make reliable decisions when communication and feedback are imperfect?**
+My research asks **how intelligent systems can learn and act reliably when information is incomplete, costly, or changing.** Causal inference, statistical learning and sequential optimization provide methodological foundations; resource-constrained networked and autonomous systems provide motivating applications.
 
-### Causal Decision Learning & Online Optimization
+### Evidence and evaluation
 
-How can causal effects be evaluated and translated into reliable sequential decisions under interference and incomplete feedback?
+I study what observations and logged feedback can establish about alternative actions, how uneven support affects candidate evaluation, and how to assess decisions when predictions and causal evidence disagree. Related work examines adaptive verification and the decision value of additional measurements. In vision and language, I explore what partial observations or behavioral tests can establish about downstream decisions and model reliability.
 
-- Causal identification and off-policy evaluation under interference
-- Doubly robust estimation, uncertainty and regret
-- Adaptive online decisions and deployment reliability
+### Learning and sequential decisions
 
-### LLM Agents & Causal World Models
+I study when to act, re-evaluate an earlier choice, or update a model under limited feedback and computation. Ongoing research examines action-dependent feasibility, uncertainty-aware selection, selective adaptation under drift, and learning dynamics in generative models. These are research questions rather than claims of universal improvement.
 
-How can LLM-generated action proposals be evaluated through causal world models before they affect real systems?
+### Cooperative intelligence and systems
 
-- LLM-generated candidate actions and causal critics
-- Dynamic causal world models and counterfactual value
-- Regret-aware action selection
+I study distributed learning, semantic communication, resource-aware coordination and network optimization. Maritime edge systems, mobile agents and heterogeneous communication networks motivate concrete constraints on sensing, communication and computation. Public work includes online causal network configuration, UAV–USV offloading, robotic inspection, semantic transmission and federated policy learning.
 
-### Communication-Aware Cooperative Intelligence
+### Longer-term goal
 
-How can agents communicate and collaborate when bandwidth, latency and shared environments constrain collective decisions?
-
-- Decision-relevant semantic communication and reliable HARQ
-- Network interference, heterogeneous coordination and delayed feedback
-- Communication-efficient distributed and federated learning
-
-### Heterogeneous Networks & SAG-S Deployment
-
-Where can the methods be tested under real constraints, from UAV–USV systems to integrated space–air–ground–sea networks?
-
-- UAV–USV collaboration and maritime edge offloading
-- Low-altitude aerial sensing and heterogeneous edge systems
-- Integrated space–air–ground–sea networks
-
+Develop reliable intelligent systems that can assess the value of information, choose when to acquire it, and coordinate decisions under changing conditions. The methodological links are the research focus; visual, language, generative and wireless settings need not share an identical mathematical model.

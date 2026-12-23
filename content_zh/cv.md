@@ -1,3 +1,7 @@
+## 研究兴趣
+
+信息与资源约束下的可靠学习与决策，包括因果评估、自适应证据获取、选择性模型更新与协同智能。
+
 ## 教育背景
 
 **澳门大学** — 理学硕士 · 智慧海洋技术  
@@ -25,7 +29,6 @@
 - **arXiv:2608.08110（公开预印本）** — Dependency-Aware HARQ and Link Adaptation for Wireless Transmission of Open-Vocabulary Scene Graphs.
 - **arXiv:2611.39935（公开预印本）** — Resource-Conditioned Federated Policy Aggregation for Queue-Energy Coupled Maritime IoT.
 
-其他尚未收到决定的在投稿件在 Publications 页面单独列出。
 
 
 ## 科研与技术能力

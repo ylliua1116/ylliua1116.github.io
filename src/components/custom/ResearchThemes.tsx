@@ -6,26 +6,11 @@ import { ChevronDown } from "lucide-react";
 import { useLocaleStore } from "@/lib/stores/localeStore";
 import { researchThemes } from "@/data/researchThemes";
 
-const themeDetails: Record<
-  string,
-  { en: string; zh: string }
-> = {
-  frontiers: {
-    en: "Connecting online learning with constrained optimization across changing network conditions.",
-    zh: "将在线学习与约束优化相结合，探索动态网络环境中的可靠决策。",
-  },
-  reliability: {
-    en: "Building reliable foundations for learning and decision-making with incomplete observations.",
-    zh: "研究不完整观测条件下的可靠学习与决策基础。",
-  },
-  adaptation: {
-    en: "Bridging adaptive learning with resource-aware operation in evolving systems.",
-    zh: "探索自适应学习与动态系统资源高效运行之间的联系。",
-  },
-  selection: {
-    en: "Connecting predictive intelligence with practical decision-making in complex networked environments.",
-    zh: "研究预测智能与复杂网络环境中实际决策之间的联系。",
-  },
+const themeDetails: Record<string, { en: string; zh: string }> = {
+  reliability: { en: "Causal evidence, predictive scores and action quality are not interchangeable. I study how statistical support and evaluation access constrain reliable choices.", zh: "因果证据、预测分数与行动质量并不等价。我研究统计支持与评估信息如何限制可靠选择。" },
+  selection: { en: "Ongoing questions include how new observations change the value of subsequent measurements and how semantic or visual information can resolve decision uncertainty. Language-model evaluation is a related setting for studying what observed behavior establishes.", zh: "关注新观测如何改变后续测量价值，以及语义或视觉信息如何消除决策不确定性。语言模型评估是研究可观测行为能够证明什么的相关场景。" },
+  adaptation: { en: "I study how delayed feedback, model changes and shared parameters affect the usefulness of further verification or computation, including controlled studies of generative learning dynamics.", zh: "研究延迟反馈、模型变化与共享参数如何影响进一步核验或计算的价值，包括生成式学习动力学的受控研究。" },
+  frontiers: { en: "Wireless edge and maritime systems provide concrete resource constraints. Online routing, distributed learning and cooperative control motivate questions about shared resources and evolving feasible actions.", zh: "无线边缘与海洋系统提供具体资源约束，在线路由、分布式学习与协同控制引出共享资源与动态可行行动等问题。" },
 };
 
 export default function ResearchThemes() {
