@@ -53,6 +53,7 @@ export default function ResearchFramework() {
     preprint: visibleResearchPapers.filter(
       (p) => p.status === "preprint"
     ).length,
+    pending: visibleResearchPapers.filter((p) => p.status === "pending").length,
   };
 
   return (
@@ -61,7 +62,7 @@ export default function ResearchFramework() {
       aria-label={
         zh
           ? "九节点科研路线与论文"
-          : "Research agenda and public outputs"
+          : "Research agenda and research outputs"
       }
     >
       {/* ============================= */}
@@ -79,8 +80,8 @@ export default function ResearchFramework() {
 
         <p className="mt-3 max-w-3xl text-sm sm:text-base leading-7 text-neutral-600 dark:text-neutral-300">
           {zh
-            ? "从证据获取到学习与决策，再到网络化系统应用。九个节点组织公开成果和持续研究的问题。"
-            : "Nine connected questions, from evidence acquisition to learning and decisions, and then to networked systems. Public outputs and ongoing research questions are distinguished."}
+            ? "从证据获取到学习与决策，再到网络化系统应用。九个节点组织正式成果、期刊稿件和持续研究的问题。"
+            : "Nine connected questions, from evidence acquisition to learning and decisions, and then to networked systems. Published work, manuscripts and ongoing research questions are distinguished."}
         </p>
       </header>
 
@@ -121,8 +122,8 @@ export default function ResearchFramework() {
 
             <span className="block text-xs text-neutral-600 dark:text-neutral-300 mt-1">
               {zh
-                ? `${counts.published} 已发表 · ${counts.accepted} 已录用 · ${counts.preprint} 预印本`
-                : `${counts.published} published · ${counts.accepted} accepted · ${counts.preprint} preprint`}
+                ? `${counts.published} 已发表 · ${counts.accepted} 已录用 · ${counts.preprint} 预印本 · ${counts.pending} 期刊稿件`
+                : `${counts.published} published · ${counts.accepted} accepted · ${counts.preprint} preprint · ${counts.pending} manuscripts`}
             </span>
           </span>
 

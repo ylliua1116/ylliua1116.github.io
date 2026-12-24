@@ -1,4 +1,4 @@
 type = "publication"
 title = "论文与研究成果"
-description = "仅列出已发表、已录用成果与公开预印本。"
+description = "已发表、已录用成果、公开预印本及在投期刊稿件，按状态分别展示。"
 source = "publications.bib"

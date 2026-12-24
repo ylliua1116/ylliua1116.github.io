@@ -34,6 +34,7 @@ const groups = [
   { key:'accepted', en:'Accepted', zh:'已录用', desc:'Accepted for a research venue; final publication details may follow', descZh:'已获得录用决定，正式出版信息可能尚待更新' },
 
   { key:'preprint', en:'Public Preprints', zh:'公开预印本', desc:'Publicly available, not equivalent to an accepted peer-reviewed article', descZh:'已公开但不等同于同行评审正式录用' },
+  { key:'pending', en:'Journal Manuscripts · Decision Pending', zh:'期刊稿件 · 待审稿决定', desc:'Unpublished journal manuscripts, listed separately from accepted and published work', descZh:'未正式发表的期刊稿件，与已录用和已发表成果分开展示' },
 
 ] as const;
 
@@ -55,7 +56,7 @@ export default function PublicationsList({ config, publications, embedded=false 
 
   const master = useMemo(()=>new Map(researchPapers.map(p=>[p.bibkey,p])),[]);
 
-  const all = useMemo(()=>publications.filter(p=>['published','accepted','preprint'].includes(p.status)).filter(p=>!query || [p.title, ...p.authors.map(a=>a.name),p.venue||'',p.description||'',...(p.keywords||[])].join(' ').toLowerCase().includes(query.toLowerCase())),[publications,query]);
+  const all = useMemo(()=>publications.filter(p=>['published','accepted','preprint','pending'].includes(p.status)).filter(p=>!query || [p.title, ...p.authors.map(a=>a.name),p.venue||'',p.description||'',...(p.keywords||[])].join(' ').toLowerCase().includes(query.toLowerCase())),[publications,query]);
 
   const matching = all.filter(p=>group==='all' || p.status===group);
 
@@ -111,7 +112,7 @@ export default function PublicationsList({ config, publications, embedded=false 
 
           const typeLabel=pub.type==='journal'?(zh?'期刊 Journal':'Journal'):pub.type==='conference'?(zh?'会议 Conference':'Conference'):pub.status==='preprint'?'arXiv Preprint':(zh?'稿件 Manuscript':'Manuscript');
 
-          const statusLabel={published:zh?'已发表':'Published',accepted:zh?'已录用':'Accepted',preprint:zh?'预印本':'Public preprint'}[g.key];
+          const statusLabel={published:zh?'已发表':'Published',accepted:zh?'已录用':'Accepted',preprint:zh?'预印本':'Public preprint',pending:zh?'待审稿决定':'Decision pending'}[g.key];
 
           const description=zh?(meta?.summaryZh||pub.description):(meta?.summary||pub.description);
 

@@ -211,5 +211,121 @@
     "archivePrefix": "arXiv",
     "primaryClass": "cs.NI",
     "legacyBibkey": "fedppo"
+  },
+  {
+    "id": "M2",
+    "bibkey": "hff",
+    "title": "Hierarchical Federated Fusion: A Robust Cooperative Sensing Framework for Maritime IoT",
+    "short": "Hierarchical Federated Fusion",
+    "shortZh": "层次联邦融合",
+    "author": "Yuli Liu and Xiaojuan Zhang",
+    "year": 2026,
+    "venue": "IEEE Internet of Things Journal · Decision pending",
+    "status": "pending",
+    "nodes": [
+      "cooperate",
+      "adapt",
+      "ocean"
+    ],
+    "selected": false,
+    "summary": "Studies hierarchical federated fusion to improve cooperative maritime sensing under heterogeneous or unreliable updates.",
+    "summaryZh": "探索面对客户端异质性与不可靠更新时的层次联邦融合与海洋协作感知。",
+    "entry": "unpublished",
+    "keywords": [
+      "Federated learning",
+      "Robust aggregation",
+      "Maritime IoT"
+    ],
+    "preview": "/papers/M2-figure1-placeholder.svg",
+    "figureVerified": false,
+    "bibtexSource": "generated",
+    "citationCount": null,
+    "citationUrl": "",
+    "pdf": "",
+    "code": "",
+    "arxiv": "",
+    "abstract": "",
+    "keywordsZh": [
+      "联邦学习",
+      "鲁棒聚合",
+      "海洋物联网"
+    ]
+  },
+  {
+    "id": "M3",
+    "bibkey": "maritime_review",
+    "title": "Multi-Node Cooperative Sensing in Maritime Environments: Challenges and Frontier Technologies",
+    "short": "Maritime Cooperative Sensing Survey",
+    "shortZh": "海洋多节点协同感知综述",
+    "author": "Yuli Liu and Xiaojuan Zhang",
+    "year": 2026,
+    "venue": "IEEE Sensors Journal · Decision pending",
+    "status": "pending",
+    "nodes": [
+      "cooperate",
+      "ocean"
+    ],
+    "selected": false,
+    "summary": "Organizes challenges and emerging approaches for sensing across heterogeneous maritime agents and links.",
+    "summaryZh": "梳理跨异构海洋智能体与链路协同感知的挑战、方法和发展方向。",
+    "entry": "unpublished",
+    "keywords": [
+      "Cooperative sensing",
+      "Maritime IoT",
+      "Survey"
+    ],
+    "preview": "/papers/M3-figure1-placeholder.svg",
+    "figureVerified": false,
+    "bibtexSource": "generated",
+    "citationCount": null,
+    "citationUrl": "",
+    "pdf": "",
+    "code": "",
+    "arxiv": "",
+    "abstract": "",
+    "keywordsZh": [
+      "协同感知",
+      "海洋物联网",
+      "综述"
+    ]
+  },
+  {
+    "id": "M4",
+    "bibkey": "qkd",
+    "title": "Cost-Efficient End-to-End Key Delivery in Heterogeneous Space–Air–Ground–Sea QKD Networks",
+    "short": "SAG-S Quantum Key Delivery",
+    "shortZh": "空天地海量子密钥交付",
+    "author": "Yuli Liu and Di Wu",
+    "year": 2026,
+    "venue": "IEEE TCOM · Decision pending",
+    "status": "pending",
+    "nodes": [
+      "communicate",
+      "decide",
+      "sags"
+    ],
+    "selected": false,
+    "summary": "Studies cost-aware end-to-end quantum key delivery across heterogeneous space–air–ground–sea links.",
+    "summaryZh": "研究空天地海异构链路上端到端量子密钥交付的成本感知优化。",
+    "entry": "unpublished",
+    "keywords": [
+      "Quantum key distribution",
+      "SAG-S networks",
+      "Routing"
+    ],
+    "preview": "/papers/M4-figure1-placeholder.svg",
+    "figureVerified": false,
+    "bibtexSource": "generated",
+    "citationCount": null,
+    "citationUrl": "",
+    "pdf": "",
+    "code": "",
+    "arxiv": "",
+    "abstract": "",
+    "keywordsZh": [
+      "量子密钥分发",
+      "空天地海网络",
+      "路由"
+    ]
   }
 ]

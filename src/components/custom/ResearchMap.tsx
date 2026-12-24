@@ -192,13 +192,13 @@ export default function ResearchMap({ embedded = false }: { embedded?: boolean }
               <p className="mt-2 max-w-4xl text-sm sm:text-base leading-7 text-[#594b6c] dark:text-violet-100/80">{zh ? active.detail_zh : active.detail}</p>
               <div className="mt-4 flex flex-wrap gap-2">{(zh ? active.tags_zh : active.tags).map((tag) => <span key={tag} className="rounded-full border border-violet-200 dark:border-violet-500/30 bg-violet-50 dark:bg-violet-500/10 px-3 py-1 text-xs text-violet-700 dark:text-violet-200">{tag}</span>)}</div>
               <div className="mt-5 border-t border-violet-100 dark:border-white/10 pt-4">
-                <div className="mb-3 flex flex-wrap items-center gap-2 text-xs font-semibold text-violet-700 dark:text-violet-200"><span>{zh ? "相关公开成果" : "RELATED PUBLIC OUTPUTS"}</span><span className="rounded-full border border-violet-300/40 px-2 py-0.5 text-[10px]">{currentPapers.length}</span></div>
+                <div className="mb-3 flex flex-wrap items-center gap-2 text-xs font-semibold text-violet-700 dark:text-violet-200"><span>{zh ? "相关论文与稿件" : "RELATED PAPERS & MANUSCRIPTS"}</span><span className="rounded-full border border-violet-300/40 px-2 py-0.5 text-[10px]">{currentPapers.length}</span></div>
                 {currentPapers.length ? <div className="flex flex-col gap-2">{currentPapers.map(paper => <div key={paper.id} className="flex items-start gap-2 rounded-xl bg-violet-50/80 dark:bg-violet-300/10 border border-violet-200/40 dark:border-violet-300/15 px-2.5 py-2">
                   <span className="shrink-0 rounded-md border border-violet-300/60 dark:border-violet-300/25 px-1.5 py-0.5 font-mono text-[11px] text-violet-700 dark:text-violet-200">{paper.id}</span>
                   <div className="min-w-0 flex-1"><Link href={`/publications/#paper-${paper.bibkey}`} className="text-xs sm:text-sm font-medium text-[#453060] dark:text-violet-100 hover:underline">{zh ? paper.shortZh : paper.short} ↗</Link><div className="mt-0.5 text-[11px] text-violet-700/70 dark:text-violet-200/70">{paper.venue} · {({published:zh ? "已发表":"Published", accepted:zh ? "已录用":"Accepted", preprint:zh ? "公开预印本":"Public preprint", pending:zh ? "在投 / 审稿中":"Pending decision"} as Record<string,string>)[paper.status]}</div></div>
                   {paper.url && <a href={paper.url} target="_blank" rel="noopener noreferrer" aria-label={`${paper.short} external publication link`} className="shrink-0 p-1.5 text-violet-700 dark:text-violet-200 hover:opacity-75"><ArrowUpRight className="w-4 h-4" /></a>}
                 </div>)}</div>
-                  : <p className="text-sm text-[#756985] dark:text-violet-300/80">{zh ? "当前研究主题，暂无关联公开成果" : "Research focus; no linked public output yet"}</p>}
+                  : <p className="text-sm text-[#756985] dark:text-violet-300/80">{zh ? "当前研究主题，暂无关联论文或稿件" : "Research focus; no linked paper or manuscript yet"}</p>}
               </div>
               {researchThemes.some(topic => topic.nodes.includes(active.id)) && (
                 <div className="mt-4 rounded-xl border border-dashed border-violet-300/70 dark:border-violet-400/40 bg-violet-50/55 dark:bg-violet-400/5 p-3">
@@ -220,7 +220,7 @@ export default function ResearchMap({ embedded = false }: { embedded?: boolean }
           )}
         </AnimatePresence>
         <div className="mt-5 flex flex-wrap justify-between items-center gap-3 text-xs text-violet-600 dark:text-violet-200/80">
-          <span>{zh ? "研究主题与公开成果分开展示" : "Research themes and public outputs are shown separately"}</span>
+          <span>{zh ? "研究主题与论文、稿件分开展示" : "Research themes, papers and manuscripts are shown separately"}</span>
           {embedded && <Link href="/research/" className="inline-flex items-center gap-1 font-semibold hover:underline">{zh ? "完整研究框架与论文 →" : "Full research framework & papers"}<ArrowUpRight className="w-3.5 h-3.5" /></Link>}
         </div>
       </div>
